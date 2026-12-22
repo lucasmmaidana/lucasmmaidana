@@ -1,29 +1,25 @@
-<h1 align="center">Hi 👋, I'm Lucas</h1>
-<h3 align="center">Frontend Developer and Engineering student from Argentina</h3>
+### Hi, I'm Lucas 🌵
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lucasmmaidana&label=Profile%20views&color=0e75b6&style=flat" alt="lucasmmaidana" /> </p>
+Frontend engineer from Argentina. I've spent 5+ years building design systems, Next.js apps and accessible interfaces, and I'm an Information Systems Engineer (UTN).
 
-- 💻  I code mostly in **React**⚛ & **Next.js**
+**Right now**
 
-- Passionate for CSS, UX and web accessibility 🤝
+- Building Lyric's React component library (TypeScript, Tailwind, shadcn/ui, Storybook) and a Next.js App Router app in a Turborepo monorepo, via Forte Group.
+- Running [Corrientes Teatral](https://corrientesteatral.com.ar/), every theatre show in Corrientes, Argentina, in one place. I designed and built it, and I keep it running. It's made with Next.js, TypeScript and Prisma.
 
-- 👨‍💻 All of my projects are available at [lucasmaidana.me](https://lucasmaidana.me) 🌵
+**Before**
 
-- 📝 I write about CSS at [my blog](https://sinlevantar.blogspot.com/)
+- Design systems at Autodesk: a React + MUI library and a Web Components library with Lit, with design tokens and Storybook docs.
+- React Native at LATAM Airlines and Farmacity, and web apps for GoNoodle and Roundfeather, all via Globant.
 
-- 📫 Mail me [lucasmaidanasoy@gmail.com](mailto:lucasmaidanasoy@gmail.com)
+**What I care about**: component libraries that teams actually adopt, accessibility from the first `<div>`, and good CSS.
 
-- 📄 Know about my experiences and education in my [linkedin.com/in/lucasmaidana/](https://linkedin.com/in/lucasmaidana/)
+**Stack**: React, Next.js, TypeScript, React Native, Tailwind CSS, Web Components, Storybook, Jest/Vitest, Figma.
 
-<h3 align="left">Connect with me:</h3>
-<p background-color="white" align="left">
-<a href="https://codepen.io/lucasmaidana" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codepen.svg" alt="lucasmaidana" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/lucasmaidana/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="lucasmaidana/" height="30" width="40" /></a>
-<a href="https://twitter.com/lucasmmaidana" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="lucasmmaidana" height="30" width="40" /></a>
-<a href="https://www.behance.net/lucasmmaidana" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/behance.svg" alt="lucasmmaidana" height="30" width="40" /></a>
+**Find me**
 
-</p>
-<br/>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=lucasmmaidana&show_icons=true&locale=en" alt="lucasmmaidana" />&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lucasmmaidana&show_icons=true&locale=en&layout=compact" alt="lucasmmaidana" /></p>
-
+- Portfolio and projects: [lucasmaidana.me](https://www.lucasmaidana.me/)
+- Resume: [lucasmaidana.me/resume](https://www.lucasmaidana.me/resume/)
+- LinkedIn: [in/lucasmaidana](https://www.linkedin.com/in/lucasmaidana/)
+- CodePen: [LucasMaidana](https://codepen.io/LucasMaidana)
+- Blog about CSS, in Spanish: [Sin levantar](https://sinlevantar.blogspot.com/)
